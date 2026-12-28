@@ -1,0 +1,10 @@
+{
+  "name": "Kira Investigation Final",
+  "description": "A real-time multiplayer social deduction game inspired by Death Note, featuring a server-authoritative Ryuk game engine, secret roles, private DMs, blind voting, and Death Note countdowns. with a sleek dark mode UI and WebSocket support for low-latency gameplay. Let\u0027s add custom sound effects and push notifications for night phases.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
